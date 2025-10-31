@@ -5,20 +5,13 @@ p {
 }
 
 .thumbnail {
-  display: block;
-  width: 300px;
+  width: 100%;
 }
 
 .search-bar {
   display: block;
 }
 
-.video-preview {
-  width: 300px;
-  display: inline-block;
-  vertical-align: top;
-  margin-right: 15px;
-}
 
 .video-title {
   margin-top: 0;
@@ -29,15 +22,17 @@ p {
   
 }
 
+.video-info-grid {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+
 .channel-picture {
-  display: inline-block;
-  width: 50px;
-  vertical-align: top;
+
 }
 
 .video-info {
-  display: inline-block;
-  width: 200px;
+
 }
 
 .profile-picture {
@@ -57,4 +52,11 @@ p {
 
 .video-author {
   margin-bottom: 4px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 16px;
+  row-gap: 40px;
 }
